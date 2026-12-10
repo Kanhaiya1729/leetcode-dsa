@@ -91,6 +91,7 @@ Learn the pattern → Practice the pattern → Recognize the pattern → Build c
 | [1991-find-the-middle-index-in-array](https://github.com/Kanhaiya1729/leetcode-dsa/tree/master/1991-find-the-middle-index-in-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Kanhaiya1729/leetcode-dsa/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2090-k-radius-subarray-averages](https://github.com/Kanhaiya1729/leetcode-dsa/tree/master/2090-k-radius-subarray-averages) |
+| [2295-replace-elements-in-an-array](https://github.com/Kanhaiya1729/leetcode-dsa/tree/master/2295-replace-elements-in-an-array) |
 | [2574-left-and-right-sum-differences](https://github.com/Kanhaiya1729/leetcode-dsa/tree/master/2574-left-and-right-sum-differences) |
 | [3665-twisted-mirror-path-count](https://github.com/Kanhaiya1729/leetcode-dsa/tree/master/3665-twisted-mirror-path-count) |
 | [3693-climbing-stairs-ii](https://github.com/Kanhaiya1729/leetcode-dsa/tree/master/3693-climbing-stairs-ii) |
@@ -116,6 +117,7 @@ Learn the pattern → Practice the pattern → Recognize the pattern → Build c
 | [1207-unique-number-of-occurrences](https://github.com/Kanhaiya1729/leetcode-dsa/tree/master/1207-unique-number-of-occurrences) |
 | [1748-sum-of-unique-elements](https://github.com/Kanhaiya1729/leetcode-dsa/tree/master/1748-sum-of-unique-elements) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Kanhaiya1729/leetcode-dsa/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
+| [2295-replace-elements-in-an-array](https://github.com/Kanhaiya1729/leetcode-dsa/tree/master/2295-replace-elements-in-an-array) |
 ## String
 |  |
 | ------- |
@@ -241,6 +243,7 @@ Learn the pattern → Practice the pattern → Recognize the pattern → Build c
 | [0832-flipping-an-image](https://github.com/Kanhaiya1729/leetcode-dsa/tree/master/0832-flipping-an-image) |
 | [0844-backspace-string-compare](https://github.com/Kanhaiya1729/leetcode-dsa/tree/master/0844-backspace-string-compare) |
 | [0867-transpose-matrix](https://github.com/Kanhaiya1729/leetcode-dsa/tree/master/0867-transpose-matrix) |
+| [2295-replace-elements-in-an-array](https://github.com/Kanhaiya1729/leetcode-dsa/tree/master/2295-replace-elements-in-an-array) |
 ## Sliding Window
 |  |
 | ------- |
